@@ -1,0 +1,52 @@
+# Voir le statut des migrations
+php artisan migrate:status
+
+# Annuler la dernière migration
+php artisan migrate:rollback
+
+# Tout supprimer et recréer
+php artisan migrate:fresh
+
+# Tout supprimer, recréer et peupler
+php artisan migrate:fresh --seed
+
+# Exécuter uniquement les seeders
+php artisan db:seed
+
+# Exécuter un seeder spécifique
+php artisan db:seed --class=UserSeeder
+
+# Voir les tables
+php artisan db:show
+
+# Voir les colonnes d'une table
+php artisan db:table users
+
+
+
+/*
+|--------------------------------------------------------------------------
+| Commandes personnalisées disponibles
+|--------------------------------------------------------------------------
+|
+| Les commandes suivantes sont disponibles manuellement:
+|
+| php artisan stock:check-alerts       - Vérifier les alertes de stock
+| php artisan stock:send-daily-report  - Envoyer le rapport journalier
+| php artisan stock:clean-alerts       - Nettoyer les anciennes alertes
+| php artisan stock:clear-cache        - Vider le cache du dashboard
+| php artisan stock:create-admin       - Créer un utilisateur admin
+| php artisan stock:stats              - Afficher les statistiques
+|
+*/
+
++--------------+-------------------------------+--------------+
+| Rôle         | Email                         | Mot de passe |
++--------------+-------------------------------+--------------+
+| Admin        | admin@gestionstock.com        | password123  |
+| Gestionnaire | gestionnaire@gestionstock.com | password123  |
+| Caissier     | caissier1@gestionstock.com    | password123  |
+| Caissier     | caissier2@gestionstock.com    | password123  |
++--------------+-------------------------------+--------------+
+
+password@123

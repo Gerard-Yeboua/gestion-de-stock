@@ -1,0 +1,5 @@
+ Email : `admin@gestionstock.com`
+ Mot de passe : `password123`
+
+ Email :`koffi.yeboua@uvci.edu.ci`
+ Mot de passe : `Password@123`
